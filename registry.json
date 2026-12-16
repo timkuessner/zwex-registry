@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "tools": [
+        {
+            "name": "hello",
+            "description": "example tool",
+            "repo": "timkuessner/hello",
+            "version": "1.0.0",
+            "assets": {
+                "linux-x86_64": {
+                    "file": "hello-linux-x86_64",
+                    "sha256": "6b071bb5d5805c1c0c8d79c28975cabd7c26e7743919af5223886cd8d78d3a43"
+                }
+            }
+        }
+    ]
+}
