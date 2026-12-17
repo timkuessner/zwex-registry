@@ -12,6 +12,38 @@
                     "sha256": "6b071bb5d5805c1c0c8d79c28975cabd7c26e7743919af5223886cd8d78d3a43"
                 }
             }
+        },
+        {
+            "name": "zwex-hello",
+            "description": "Test tool: prints hello and its arguments",
+            "repo": "timkuessner/zwex-hello",
+            "version": "0.1.0",
+            "assets": {
+                "linux-x86_64": {
+                    "file": "zwex-hello-linux-x86_64",
+                    "sha256": "1b814b3dd26ed6f6bb25851a8fa872cb2f60a75a4301efc4245c3d49b5740dc0"
+                },
+                "linux-aarch64": {
+                    "file": "zwex-hello-linux-aarch64",
+                    "sha256": "71a8edebcb569149fc36b84bccbea4c78a59a7531f4041004fd484610eabdea8"
+                },
+                "windows-x86_64": {
+                    "file": "zwex-hello-windows-x86_64.exe",
+                    "sha256": "35e33aa65b94e44eca69f1aadee8fe7e99d80613bbd01e0a9e62537523ae3da0"
+                },
+                "windows-aarch64": {
+                    "file": "zwex-hello-windows-aarch64.exe",
+                    "sha256": "fcc4cecbdf3da211d6e9dad12021c02eeed7ccf6e1bc6563da12ddbec73b0e6a"
+                },
+                "macos-x86_64": {
+                    "file": "zwex-hello-macos-x86_64",
+                    "sha256": "b82370cc71ce618d35b6262e744b9f5ce893b05899d4a275b84c1b46f6451edd"
+                },
+                "macos-aarch64": {
+                    "file": "zwex-hello-macos-aarch64",
+                    "sha256": "1f326e243a72a3f9c0413e1a60b8f7bf6737315ff8f75b227afa3237f7a905ea"
+                }
+            }
         }
     ]
 }
