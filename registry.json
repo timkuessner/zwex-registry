@@ -44,6 +44,38 @@
                     "sha256": "1f326e243a72a3f9c0413e1a60b8f7bf6737315ff8f75b227afa3237f7a905ea"
                 }
             }
+        },
+        {
+            "name": "zwlop",
+            "description": "Test tool: prints hello and its arguments",
+            "repo": "timkuessner/zwex-slop",
+            "version": "0.0.1",
+            "assets": {
+                "linux-x86_64": {
+                    "file": "zwlop-linux-x86_64",
+                    "sha256": "7c2960fa89dad37ce8f2095c81f1cc056e33b3663f8dab507d7537385d715465"
+                },
+                "linux-aarch64": {
+                    "file": "zwlop-linux-aarch64",
+                    "sha256": "9ffed427cab57ad528a605f9c6ff1f5253b1abec3201a8d2c58066ad8304e918"
+                },
+                "windows-x86_64": {
+                    "file": "zwlop-windows-x86_64.exe",
+                    "sha256": "27b91bcb6716d1bb6ecdbb6027c7c2736102990429287b4b315b1dc4794f17e4"
+                },
+                "windows-aarch64": {
+                    "file": "zwlop-windows-aarch64.exe",
+                    "sha256": "96023612dcc72cea4f788751152d85985e4300791afcc710dd819db3e43a3e74"
+                },
+                "macos-x86_64": {
+                    "file": "zwlop-macos-x86_64",
+                    "sha256": "a50f770d57ba4c5763c5272fd98bc86732ee11620e37ac4ca38f0210f88c27d0"
+                },
+                "macos-aarch64": {
+                    "file": "zwlop-macos-aarch64",
+                    "sha256": "073b72403cd739f7551cce72e641fcab844b5bc9592b753e17d70b44f3ddf407"
+                }
+            }
         }
     ]
 }
