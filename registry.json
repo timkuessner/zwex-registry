@@ -5,49 +5,50 @@
             "repository": "timkuessner/zwex-hello",
             "manifest": {
                 "schema": 1,
-                "name": "zwex-hello",
+                "name": "hello",
                 "version": "0.1.0",
                 "description": "Test tool: prints hello and its arguments",
+                "license": "MIT",
                 "entrypoint": {
                     "runtime": "native",
-                    "path": "zwex-hello"
+                    "path": "hello"
                 },
                 "artifacts": {
                     "linux-x86_64": {
-                        "file": "zwex-hello-linux-x86_64",
-                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-linux-x86_64",
+                        "file": "hello-linux-x86_64",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/hello-linux-x86_64",
                         "format": "binary",
-                        "sha256": "1b814b3dd26ed6f6bb25851a8fa872cb2f60a75a4301efc4245c3d49b5740dc0"
+                        "sha256": "9ebabcd73de20eda68fc520815666136f1d9b749afc71aa6ee1f3cd145ddc1c4"
                     },
                     "linux-aarch64": {
-                        "file": "zwex-hello-linux-aarch64",
-                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-linux-aarch64",
+                        "file": "hello-linux-aarch64",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/hello-linux-aarch64",
                         "format": "binary",
-                        "sha256": "71a8edebcb569149fc36b84bccbea4c78a59a7531f4041004fd484610eabdea8"
+                        "sha256": "f3bc15f6269fa7c0d4ff2b5898164c8359c98719257c913d311f7bb46d49d934"
                     },
                     "windows-x86_64": {
-                        "file": "zwex-hello-windows-x86_64.exe",
-                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-windows-x86_64.exe",
+                        "file": "hello-windows-x86_64.exe",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/hello-windows-x86_64.exe",
                         "format": "binary",
-                        "sha256": "35e33aa65b94e44eca69f1aadee8fe7e99d80613bbd01e0a9e62537523ae3da0"
+                        "sha256": "e2eb656e53d936097fba64b1ba8683a69f12b80c8ca63765d516b5faf1e3d57e"
                     },
                     "windows-aarch64": {
-                        "file": "zwex-hello-windows-aarch64.exe",
-                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-windows-aarch64.exe",
+                        "file": "hello-windows-aarch64.exe",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/hello-windows-aarch64.exe",
                         "format": "binary",
-                        "sha256": "fcc4cecbdf3da211d6e9dad12021c02eeed7ccf6e1bc6563da12ddbec73b0e6a"
+                        "sha256": "d657f8ec34bb8e834a17494f98800077d719b892c4f534171ba92efe6a6c36fe"
                     },
                     "macos-x86_64": {
-                        "file": "zwex-hello-macos-x86_64",
-                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-macos-x86_64",
+                        "file": "hello-macos-x86_64",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/hello-macos-x86_64",
                         "format": "binary",
-                        "sha256": "b82370cc71ce618d35b6262e744b9f5ce893b05899d4a275b84c1b46f6451edd"
+                        "sha256": "e7041176f070c1b19a65b0efa96ac06f77f0b8bf1226842fb4a3aa103a2bc09b"
                     },
                     "macos-aarch64": {
-                        "file": "zwex-hello-macos-aarch64",
-                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-macos-aarch64",
+                        "file": "hello-macos-aarch64",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/hello-macos-aarch64",
                         "format": "binary",
-                        "sha256": "1f326e243a72a3f9c0413e1a60b8f7bf6737315ff8f75b227afa3237f7a905ea"
+                        "sha256": "1b85fc36851bfae95a16e098649d32ba198480b46d96bb67b221fe9c81ecf87c"
                     }
                 }
             }
