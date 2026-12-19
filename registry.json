@@ -1,79 +1,105 @@
 {
     "schema": 1,
-    "tools": [
+    "packages": [
         {
-            "name": "hello",
-            "description": "example tool",
-            "repo": "timkuessner/hello",
-            "version": "1.0.0",
-            "assets": {
-                "linux-x86_64": {
-                    "file": "hello-linux-x86_64",
-                    "sha256": "6b071bb5d5805c1c0c8d79c28975cabd7c26e7743919af5223886cd8d78d3a43"
+            "repository": "timkuessner/zwex-hello",
+            "manifest": {
+                "schema": 1,
+                "name": "zwex-hello",
+                "version": "0.1.0",
+                "description": "Test tool: prints hello and its arguments",
+                "entrypoint": {
+                    "runtime": "native",
+                    "path": "zwex-hello"
+                },
+                "artifacts": {
+                    "linux-x86_64": {
+                        "file": "zwex-hello-linux-x86_64",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-linux-x86_64",
+                        "format": "binary",
+                        "sha256": "1b814b3dd26ed6f6bb25851a8fa872cb2f60a75a4301efc4245c3d49b5740dc0"
+                    },
+                    "linux-aarch64": {
+                        "file": "zwex-hello-linux-aarch64",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-linux-aarch64",
+                        "format": "binary",
+                        "sha256": "71a8edebcb569149fc36b84bccbea4c78a59a7531f4041004fd484610eabdea8"
+                    },
+                    "windows-x86_64": {
+                        "file": "zwex-hello-windows-x86_64.exe",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-windows-x86_64.exe",
+                        "format": "binary",
+                        "sha256": "35e33aa65b94e44eca69f1aadee8fe7e99d80613bbd01e0a9e62537523ae3da0"
+                    },
+                    "windows-aarch64": {
+                        "file": "zwex-hello-windows-aarch64.exe",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-windows-aarch64.exe",
+                        "format": "binary",
+                        "sha256": "fcc4cecbdf3da211d6e9dad12021c02eeed7ccf6e1bc6563da12ddbec73b0e6a"
+                    },
+                    "macos-x86_64": {
+                        "file": "zwex-hello-macos-x86_64",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-macos-x86_64",
+                        "format": "binary",
+                        "sha256": "b82370cc71ce618d35b6262e744b9f5ce893b05899d4a275b84c1b46f6451edd"
+                    },
+                    "macos-aarch64": {
+                        "file": "zwex-hello-macos-aarch64",
+                        "url": "https://github.com/timkuessner/zwex-hello/releases/download/v0.1.0/zwex-hello-macos-aarch64",
+                        "format": "binary",
+                        "sha256": "1f326e243a72a3f9c0413e1a60b8f7bf6737315ff8f75b227afa3237f7a905ea"
+                    }
                 }
             }
         },
         {
-            "name": "zwex-hello",
-            "description": "Test tool: prints hello and its arguments",
-            "repo": "timkuessner/zwex-hello",
-            "version": "0.1.0",
-            "assets": {
-                "linux-x86_64": {
-                    "file": "zwex-hello-linux-x86_64",
-                    "sha256": "1b814b3dd26ed6f6bb25851a8fa872cb2f60a75a4301efc4245c3d49b5740dc0"
+            "repository": "timkuessner/zwex-slop",
+            "manifest": {
+                "schema": 1,
+                "name": "zwlop",
+                "version": "0.0.1",
+                "description": "Test tool: prints hello and its arguments",
+                "entrypoint": {
+                    "runtime": "native",
+                    "path": "zwlop"
                 },
-                "linux-aarch64": {
-                    "file": "zwex-hello-linux-aarch64",
-                    "sha256": "71a8edebcb569149fc36b84bccbea4c78a59a7531f4041004fd484610eabdea8"
-                },
-                "windows-x86_64": {
-                    "file": "zwex-hello-windows-x86_64.exe",
-                    "sha256": "35e33aa65b94e44eca69f1aadee8fe7e99d80613bbd01e0a9e62537523ae3da0"
-                },
-                "windows-aarch64": {
-                    "file": "zwex-hello-windows-aarch64.exe",
-                    "sha256": "fcc4cecbdf3da211d6e9dad12021c02eeed7ccf6e1bc6563da12ddbec73b0e6a"
-                },
-                "macos-x86_64": {
-                    "file": "zwex-hello-macos-x86_64",
-                    "sha256": "b82370cc71ce618d35b6262e744b9f5ce893b05899d4a275b84c1b46f6451edd"
-                },
-                "macos-aarch64": {
-                    "file": "zwex-hello-macos-aarch64",
-                    "sha256": "1f326e243a72a3f9c0413e1a60b8f7bf6737315ff8f75b227afa3237f7a905ea"
-                }
-            }
-        },
-        {
-            "name": "zwlop",
-            "description": "Test tool: prints hello and its arguments",
-            "repo": "timkuessner/zwex-slop",
-            "version": "0.0.1",
-            "assets": {
-                "linux-x86_64": {
-                    "file": "zwlop-linux-x86_64",
-                    "sha256": "7c2960fa89dad37ce8f2095c81f1cc056e33b3663f8dab507d7537385d715465"
-                },
-                "linux-aarch64": {
-                    "file": "zwlop-linux-aarch64",
-                    "sha256": "9ffed427cab57ad528a605f9c6ff1f5253b1abec3201a8d2c58066ad8304e918"
-                },
-                "windows-x86_64": {
-                    "file": "zwlop-windows-x86_64.exe",
-                    "sha256": "27b91bcb6716d1bb6ecdbb6027c7c2736102990429287b4b315b1dc4794f17e4"
-                },
-                "windows-aarch64": {
-                    "file": "zwlop-windows-aarch64.exe",
-                    "sha256": "96023612dcc72cea4f788751152d85985e4300791afcc710dd819db3e43a3e74"
-                },
-                "macos-x86_64": {
-                    "file": "zwlop-macos-x86_64",
-                    "sha256": "a50f770d57ba4c5763c5272fd98bc86732ee11620e37ac4ca38f0210f88c27d0"
-                },
-                "macos-aarch64": {
-                    "file": "zwlop-macos-aarch64",
-                    "sha256": "073b72403cd739f7551cce72e641fcab844b5bc9592b753e17d70b44f3ddf407"
+                "artifacts": {
+                    "linux-x86_64": {
+                        "file": "zwlop-linux-x86_64",
+                        "url": "https://github.com/timkuessner/zwex-slop/releases/download/v0.0.1/zwlop-linux-x86_64",
+                        "format": "binary",
+                        "sha256": "7c2960fa89dad37ce8f2095c81f1cc056e33b3663f8dab507d7537385d715465"
+                    },
+                    "linux-aarch64": {
+                        "file": "zwlop-linux-aarch64",
+                        "url": "https://github.com/timkuessner/zwex-slop/releases/download/v0.0.1/zwlop-linux-aarch64",
+                        "format": "binary",
+                        "sha256": "9ffed427cab57ad528a605f9c6ff1f5253b1abec3201a8d2c58066ad8304e918"
+                    },
+                    "windows-x86_64": {
+                        "file": "zwlop-windows-x86_64.exe",
+                        "url": "https://github.com/timkuessner/zwex-slop/releases/download/v0.0.1/zwlop-windows-x86_64.exe",
+                        "format": "binary",
+                        "sha256": "27b91bcb6716d1bb6ecdbb6027c7c2736102990429287b4b315b1dc4794f17e4"
+                    },
+                    "windows-aarch64": {
+                        "file": "zwlop-windows-aarch64.exe",
+                        "url": "https://github.com/timkuessner/zwex-slop/releases/download/v0.0.1/zwlop-windows-aarch64.exe",
+                        "format": "binary",
+                        "sha256": "96023612dcc72cea4f788751152d85985e4300791afcc710dd819db3e43a3e74"
+                    },
+                    "macos-x86_64": {
+                        "file": "zwlop-macos-x86_64",
+                        "url": "https://github.com/timkuessner/zwex-slop/releases/download/v0.0.1/zwlop-macos-x86_64",
+                        "format": "binary",
+                        "sha256": "a50f770d57ba4c5763c5272fd98bc86732ee11620e37ac4ca38f0210f88c27d0"
+                    },
+                    "macos-aarch64": {
+                        "file": "zwlop-macos-aarch64",
+                        "url": "https://github.com/timkuessner/zwex-slop/releases/download/v0.0.1/zwlop-macos-aarch64",
+                        "format": "binary",
+                        "sha256": "073b72403cd739f7551cce72e641fcab844b5bc9592b753e17d70b44f3ddf407"
+                    }
                 }
             }
         }
